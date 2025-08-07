@@ -1,0 +1,51 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "daily-movie-tv-facts"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Worker settings
+[env.production]
+name = "daily-movie-tv-facts"
+
+[env.staging]
+name = "daily-movie-tv-facts-staging"
+
+# D1 Database bindings
+[[d1_databases]]
+binding = "DB"
+database_name = "movie-facts-db"
+database_id = "your_database_id_here"
+
+# R2 Storage bindings
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "movie-facts-media-storage"
+
+# KV Storage bindings
+[[kv_namespaces]]
+binding = "CACHE_KV"
+id = "movie_facts_cache_kv"
+
+[[kv_namespaces]]
+binding = "CONFIG_KV"
+id = "movie_facts_config_kv"
+
+# Durable Objects
+[[durable_objects.bindings]]
+name = "RATE_LIMITER"
+class_name = "RateLimiter"
+
+# Durable Objects Migrations
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RateLimiter"]
+
+# Scheduled triggers (max 3) - Movie/TV content generation with smart intervals
+[triggers]
+crons = ["0 * * * *", "15 * * * *", "30 * * * *"]
+
+# Environment variables (secrets configured via wrangler secret put)
+[vars]
+NODE_ENV = "production"
+LOG_LEVEL = "info"

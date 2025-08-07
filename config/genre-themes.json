@@ -1,0 +1,167 @@
+[
+  {
+    "id": "action_adventure",
+    "name": "Action & Adventure",
+    "description": "High-octane action movies and thrilling adventures",
+    "tmdb_genre_ids": [28, 12],
+    "content_types": ["did_you_know", "box_office", "behind_scenes", "trivia", "upcoming_release"],
+    "templates": ["did_you_know_detailed", "behind_scenes_revelation", "box_office_champion"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 88.5
+  },
+  {
+    "id": "science_fiction",
+    "name": "Science Fiction",
+    "description": "Mind-bending sci-fi movies and futuristic concepts",
+    "tmdb_genre_ids": [878],
+    "content_types": ["did_you_know", "then_vs_now", "trivia", "upcoming_release", "quotes"],
+    "templates": ["did_you_know_basic", "then_vs_now_comparison", "trivia_challenge"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 92.1
+  },
+  {
+    "id": "horror_thriller",
+    "name": "Horror & Thriller",
+    "description": "Spine-chilling horror movies and psychological thrillers",
+    "tmdb_genre_ids": [27, 53],
+    "content_types": ["did_you_know", "anniversary", "behind_scenes", "trivia"],
+    "templates": ["did_you_know_detailed", "behind_scenes_revelation", "anniversary_celebration"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 85.7
+  },
+  {
+    "id": "comedy",
+    "name": "Comedy",
+    "description": "Laugh-out-loud comedies and feel-good movies",
+    "tmdb_genre_ids": [35],
+    "content_types": ["did_you_know", "quotes", "cast_facts", "anniversary", "trivia"],
+    "templates": ["memorable_quotes", "cast_facts_spotlight", "trivia_challenge"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 79.3
+  },
+  {
+    "id": "drama",
+    "name": "Drama",
+    "description": "Powerful dramatic films and character-driven stories",
+    "tmdb_genre_ids": [18],
+    "content_types": ["awards", "cast_facts", "quotes", "anniversary", "behind_scenes"],
+    "templates": ["awards_recognition", "memorable_quotes", "cast_facts_spotlight"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 84.2
+  },
+  {
+    "id": "fantasy_family",
+    "name": "Fantasy & Family",
+    "description": "Magical fantasy films and family-friendly entertainment",
+    "tmdb_genre_ids": [14, 10751],
+    "content_types": ["did_you_know", "behind_scenes", "anniversary", "streaming_update"],
+    "templates": ["did_you_know_basic", "behind_scenes_revelation", "streaming_update_alert"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 86.8
+  },
+  {
+    "id": "animation",
+    "name": "Animation",
+    "description": "Animated movies for all ages",
+    "tmdb_genre_ids": [16],
+    "content_types": ["did_you_know", "behind_scenes", "quotes", "anniversary"],
+    "templates": ["did_you_know_basic", "behind_scenes_revelation", "memorable_quotes"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 90.4
+  },
+  {
+    "id": "crime_mystery",
+    "name": "Crime & Mystery",
+    "description": "Crime dramas, mysteries, and detective stories",
+    "tmdb_genre_ids": [80, 9648],
+    "content_types": ["did_you_know", "trivia", "cast_facts", "awards"],
+    "templates": ["trivia_challenge", "cast_facts_spotlight", "awards_recognition"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 87.6
+  },
+  {
+    "id": "romance",
+    "name": "Romance",
+    "description": "Love stories and romantic comedies",
+    "tmdb_genre_ids": [10749],
+    "content_types": ["quotes", "anniversary", "cast_facts", "streaming_update"],
+    "templates": ["memorable_quotes", "anniversary_celebration", "streaming_update_alert"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 75.9
+  },
+  {
+    "id": "superhero_blockbusters",
+    "name": "Superhero Blockbusters",
+    "description": "Marvel, DC, and superhero content",
+    "tmdb_genre_ids": [28, 12, 878, 14],
+    "content_types": ["did_you_know", "box_office", "upcoming_release", "behind_scenes", "cast_facts"],
+    "templates": ["did_you_know_detailed", "box_office_champion", "upcoming_release_hype"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 94.2
+  },
+  {
+    "id": "classic_cinema",
+    "name": "Classic Cinema",
+    "description": "Timeless movies from the golden age of Hollywood",
+    "tmdb_genre_ids": [18, 35, 10749, 37],
+    "content_types": ["anniversary", "quotes", "awards", "then_vs_now", "cast_facts"],
+    "templates": ["anniversary_celebration", "memorable_quotes", "then_vs_now_comparison"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 81.5
+  },
+  {
+    "id": "international_cinema",
+    "name": "International Cinema",
+    "description": "Foreign films and international productions",
+    "tmdb_genre_ids": [18, 35, 27, 53, 28],
+    "content_types": ["did_you_know", "awards", "streaming_update", "anniversary"],
+    "templates": ["did_you_know_basic", "awards_recognition", "streaming_update_alert"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 78.3
+  },
+  {
+    "id": "tv_series_highlights",
+    "name": "TV Series Highlights",
+    "description": "Popular television shows and series content",
+    "tmdb_genre_ids": [],
+    "content_types": ["tv_renewal", "streaming_update", "cast_facts", "behind_scenes", "trivia"],
+    "templates": ["tv_renewal_news", "streaming_update_alert", "cast_facts_spotlight"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 89.7
+  },
+  {
+    "id": "documentary_true_story",
+    "name": "Documentary & True Stories",
+    "description": "Documentary films and based-on-true-story content",
+    "tmdb_genre_ids": [99],
+    "content_types": ["did_you_know", "awards", "streaming_update", "behind_scenes"],
+    "templates": ["did_you_know_detailed", "awards_recognition", "streaming_update_alert"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 73.8
+  },
+  {
+    "id": "seasonal_holidays",
+    "name": "Seasonal & Holidays",
+    "description": "Holiday-themed and seasonal movie content",
+    "tmdb_genre_ids": [35, 10751, 14],
+    "content_types": ["anniversary", "streaming_update", "quotes", "trivia"],
+    "templates": ["anniversary_celebration", "streaming_update_alert", "memorable_quotes"],
+    "last_used": null,
+    "usage_frequency": 0,
+    "engagement_score": 82.4
+  }
+]

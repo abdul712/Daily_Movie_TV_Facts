@@ -1,0 +1,132 @@
+[
+  {
+    "id": "did_you_know_basic",
+    "name": "Did You Know - Basic",
+    "category": "did_you_know",
+    "template": "🎬 DID YOU KNOW?\n\n{fact}\n\n{movie_title} {additional_info}\n\n#{hashtag1} #{hashtag2} #MovieFacts #Cinema",
+    "image_style": "poster",
+    "viral_triggers": ["mind-blowing", "incredible", "shocking", "unbelievable"],
+    "engagement_score": 85,
+    "requires_images": true
+  },
+  {
+    "id": "did_you_know_detailed",
+    "name": "Did You Know - Detailed",
+    "category": "did_you_know",
+    "template": "🤯 MIND = BLOWN!\n\n{detailed_fact}\n\nThis changes everything about how we watch {movie_title}!\n\nWhat other hidden details have you noticed? 👇\n\n#{movie_title} #BehindTheScenes #MovieSecrets #FilmFacts",
+    "image_style": "backdrop",
+    "viral_triggers": ["mind-blown", "changes everything", "hidden details", "secrets"],
+    "engagement_score": 92,
+    "requires_images": true
+  },
+  {
+    "id": "anniversary_celebration",
+    "name": "Anniversary Celebration",
+    "category": "anniversary",
+    "template": "🎉 {years} YEARS AGO TODAY!\n\n{movie_title} premiered and gave us {memorable_quote_or_scene}!\n\nTime flies when you're watching great movies! ⏰\n\nHow does this classic hold up today? Share your thoughts! 👇\n\n#{movie_title} #Anniversary #Throwback #ClassicCinema",
+    "image_style": "poster",
+    "viral_triggers": ["time flies", "classic", "holds up", "memories"],
+    "engagement_score": 78,
+    "requires_images": true
+  },
+  {
+    "id": "then_vs_now_comparison",
+    "name": "Then vs Now Comparison",
+    "category": "then_vs_now",
+    "template": "⚡ THEN VS NOW\n\n{comparison_text}\n\n{movie_title} ({original_year}) vs {current_context}\n\nHow times have changed! What's your take? 🤔\n\n#{movie_title} #ThenVsNow #MovieEvolution #Cinema",
+    "image_style": "custom",
+    "viral_triggers": ["how times have changed", "evolution", "comparison", "your take"],
+    "engagement_score": 88,
+    "requires_images": true
+  },
+  {
+    "id": "box_office_champion",
+    "name": "Box Office Champion",
+    "category": "box_office",
+    "template": "💰 BOX OFFICE CHAMPION!\n\n{movie_title} {box_office_achievement}\n\n{interesting_box_office_fact}\n\nMoney talks, but great storytelling speaks louder! 🎬\n\n#{movie_title} #BoxOffice #MovieSuccess #Hollywood",
+    "image_style": "backdrop",
+    "viral_triggers": ["champion", "money talks", "success story", "achievement"],
+    "engagement_score": 75,
+    "requires_images": true
+  },
+  {
+    "id": "behind_scenes_revelation",
+    "name": "Behind the Scenes Revelation",
+    "category": "behind_scenes",
+    "template": "🎭 BEHIND THE SCENES MAGIC!\n\n{behind_scenes_fact}\n\nThe making of {movie_title} was just as incredible as the final product!\n\nWhat's your favorite behind-the-scenes movie fact? 🎬\n\n#{movie_title} #BehindTheScenes #MovieMagic #FilmMaking",
+    "image_style": "backdrop",
+    "viral_triggers": ["magic", "incredible", "making of", "favorite fact"],
+    "engagement_score": 90,
+    "requires_images": true
+  },
+  {
+    "id": "awards_recognition",
+    "name": "Awards Recognition",
+    "category": "awards",
+    "template": "🏆 AWARD-WINNING EXCELLENCE!\n\n{movie_title} {award_achievement}\n\n{award_significance}\n\nRecognition well deserved! What's your favorite award-winning movie? ⭐\n\n#{movie_title} #Awards #Excellence #Cinema #Oscar #Golden Globe",
+    "image_style": "poster",
+    "viral_triggers": ["excellence", "well deserved", "recognition", "favorite"],
+    "engagement_score": 82,
+    "requires_images": true
+  },
+  {
+    "id": "upcoming_release_hype",
+    "name": "Upcoming Release Hype",
+    "category": "upcoming_release",
+    "template": "🚨 COMING SOON ALERT!\n\n{movie_title} drops on {release_date}!\n\n{hype_details}\n\nWho else has this on their watchlist? 🍿\n\n#{movie_title} #ComingSoon #NewRelease #MustWatch #Excited",
+    "image_style": "poster",
+    "viral_triggers": ["alert", "drops", "watchlist", "must-watch", "excited"],
+    "engagement_score": 94,
+    "requires_images": true
+  },
+  {
+    "id": "tv_renewal_news",
+    "name": "TV Renewal News",
+    "category": "tv_renewal",
+    "template": "📺 RENEWAL CELEBRATION!\n\n{tv_title} has been renewed for {season_info}!\n\n{renewal_excitement}\n\nFans rejoice! What are you hoping to see next season? 🎉\n\n#{tv_title} #Renewed #TVNews #MoreSeasons #FansRejoice",
+    "image_style": "backdrop",
+    "viral_triggers": ["celebration", "fans rejoice", "hoping to see", "excitement"],
+    "engagement_score": 89,
+    "requires_images": true
+  },
+  {
+    "id": "streaming_update_alert",
+    "name": "Streaming Update Alert",
+    "category": "streaming_update",
+    "template": "📡 STREAMING UPDATE!\n\n{streaming_news}\n\n{movie_title} is now available on {platform}!\n\nPerfect for your weekend binge! What's on your watchlist? 🎬\n\n#{movie_title} #{platform} #StreamingNow #WeekendPlans #Binge",
+    "image_style": "poster",
+    "viral_triggers": ["perfect for", "weekend binge", "watchlist", "streaming now"],
+    "engagement_score": 86,
+    "requires_images": true
+  },
+  {
+    "id": "trivia_challenge",
+    "name": "Trivia Challenge",
+    "category": "trivia",
+    "template": "🧠 TRIVIA CHALLENGE!\n\n{trivia_question}\n\nAnswer in the comments below! 👇\n\nBonus points if you know this without looking it up! 🎯\n\n#{movie_title} #Trivia #Challenge #MovieNerd #GuessWhat",
+    "image_style": "text_overlay",
+    "viral_triggers": ["challenge", "bonus points", "without looking", "movie nerd"],
+    "engagement_score": 91,
+    "requires_images": true
+  },
+  {
+    "id": "memorable_quotes",
+    "name": "Memorable Quotes",
+    "category": "quotes",
+    "template": "💬 ICONIC QUOTE ALERT!\n\n\"{memorable_quote}\"\n\n- {movie_title} ({year})\n\nSome lines never get old! What's your favorite movie quote? 🎬\n\n#{movie_title} #IconicQuotes #MovieLines #Classic #Memorable",
+    "image_style": "backdrop",
+    "viral_triggers": ["iconic", "never get old", "favorite quote", "memorable"],
+    "engagement_score": 87,
+    "requires_images": true
+  },
+  {
+    "id": "cast_facts_spotlight",
+    "name": "Cast Facts Spotlight",
+    "category": "cast_facts",
+    "template": "⭐ CAST SPOTLIGHT!\n\n{cast_fact}\n\nThe cast of {movie_title} brought so much to the screen!\n\nWhich performance stood out most to you? 🎭\n\n#{movie_title} #CastFacts #Performance #Acting #Spotlight",
+    "image_style": "backdrop",
+    "viral_triggers": ["spotlight", "brought so much", "stood out", "performance"],
+    "engagement_score": 83,
+    "requires_images": true
+  }
+]
